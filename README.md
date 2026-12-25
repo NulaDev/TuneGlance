@@ -2,6 +2,8 @@
 
 A music player widget for the KDE Plasma 6 panel, with an animated popup.
 
+<img src="screenshots/TuneGlance.png" alt="TuneGlance screenshot" width="300">
+
 ## Features
 
 - Song title, artist and album cover in the panel, with scrolling for long titles
