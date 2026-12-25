@@ -1,0 +1,19 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "NulaDev"
+            }
+        ],
+        "Category": "Multimedia",
+        "Description": "Panel music player with an animated popup",
+        "Icon": "view-media-track",
+        "Id": "org.glance.tuneglance",
+        "License": "GPL-2.0-or-later",
+        "Name": "TuneGlance",
+        "Version": "1.2.2",
+        "Website": "https://github.com/NulaDev/TuneGlance"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

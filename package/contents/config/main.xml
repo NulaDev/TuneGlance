@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+  <group name="General">
+    <entry name="playerMode" type="Int"><default>0</default></entry>
+    <entry name="playerFallback" type="Bool"><default>false</default></entry>
+    <entry name="preferredPlayer" type="String"><default></default></entry>
+    <entry name="useCustomFont" type="Bool"><default>false</default></entry>
+    <entry name="customFont" type="Font"><default></default></entry>
+    <entry name="showWhenNoMedia" type="Bool"><default>true</default></entry>
+    <entry name="noMediaText" type="String"><default>No media found</default></entry>
+    <entry name="volumeMethod" type="Int"><default>0</default></entry>
+    <entry name="panelFitLimit" type="Int"><default>450</default></entry>
+    <entry name="panelFitText" type="Bool"><default>false</default></entry>
+    <entry name="osdShow" type="Bool"><default>true</default></entry>
+    <entry name="osdIcon" type="Int"><default>0</default></entry>
+    <entry name="osdLabel" type="Int"><default>0</default></entry>
+    <entry name="volumeStep" type="Int"><default>5</default></entry>
+    <entry name="panelFillSpace" type="Bool"><default>false</default></entry>
+    <entry name="panelTextAlign" type="Int"><default>0</default></entry>
+    <entry name="panelShowIcon" type="Bool"><default>true</default></entry>
+    <entry name="panelShowText" type="Bool"><default>true</default></entry>
+    <entry name="panelShowPrev" type="Bool"><default>true</default></entry>
+    <entry name="panelShowPlayPause" type="Bool"><default>true</default></entry>
+    <entry name="panelShowNext" type="Bool"><default>true</default></entry>
+    <entry name="panelIcon" type="String"><default>view-media-track</default></entry>
+    <entry name="panelIconSize" type="Int"><default>75</default></entry>
+    <entry name="panelUseCover" type="Bool"><default>true</default></entry>
+    <entry name="panelCoverFallback" type="Bool"><default>true</default></entry>
+    <entry name="panelCoverRadius" type="Int"><default>4</default></entry>
+    <entry name="panelTitlePos" type="Int"><default>1</default></entry>
+    <entry name="panelArtistPos" type="Int"><default>1</default></entry>
+    <entry name="panelAlbumPos" type="Int"><default>0</default></entry>
+    <entry name="panelHideAlbumSingles" type="Bool"><default>false</default></entry>
+    <entry name="panelUseFixedWidth" type="Bool"><default>false</default></entry>
+    <entry name="panelFixedWidth" type="Int"><default>200</default></entry>
+    <entry name="panelMaxWidth" type="Int"><default>200</default></entry>
+    <entry name="panelTruncStyle" type="Int"><default>1</default></entry>
+    <entry name="panelScrollEnabled" type="Bool"><default>true</default></entry>
+    <entry name="panelScrollSpeed" type="Int"><default>3</default></entry>
+    <entry name="panelScrollMode" type="Int"><default>0</default></entry>
+    <entry name="panelScrollPauseNotPlaying" type="Bool"><default>false</default></entry>
+    <entry name="panelScrollResetOnPause" type="Bool"><default>false</default></entry>
+    <entry name="panelControlsSize" type="Int"><default>70</default></entry>
+    <entry name="panelControlsSpacing" type="Bool"><default>true</default></entry>
+    <entry name="panelBgProgress" type="Bool"><default>true</default></entry>
+    <entry name="panelBgCoverColors" type="Bool"><default>true</default></entry>
+    <entry name="panelBgRadius" type="Int"><default>6</default></entry>
+    <entry name="panelHideKeybindTooltip" type="Bool"><default>true</default></entry>
+    <entry name="tooltipShowVolume" type="Bool"><default>true</default></entry>
+    <entry name="tooltipShowPlayer" type="Bool"><default>false</default></entry>
+    <entry name="fullShowCover" type="Bool"><default>true</default></entry>
+    <entry name="fullShowProgress" type="Bool"><default>true</default></entry>
+    <entry name="fullTextAlign" type="Int"><default>1</default></entry>
+    <entry name="fullShowText" type="Bool"><default>true</default></entry>
+    <entry name="fullTextPos" type="Int"><default>1</default></entry>
+    <entry name="fullShowVolume" type="Bool"><default>true</default></entry>
+    <entry name="fullShowShuffle" type="Bool"><default>true</default></entry>
+    <entry name="fullShowPlayback" type="Bool"><default>true</default></entry>
+    <entry name="fullShowLoop" type="Bool"><default>true</default></entry>
+    <entry name="fullFillControls" type="Bool"><default>true</default></entry>
+    <entry name="fullMinWidth" type="Int"><default>260</default></entry>
+    <entry name="fullMaxWidth" type="Int"><default>320</default></entry>
+    <entry name="fullShowPlayerSelector" type="Bool"><default>false</default></entry>
+    <entry name="onlineArtwork" type="Bool"><default>true</default></entry>
+    <entry name="fullPlaceholder" type="String"><default></default></entry>
+    <entry name="fullRoundCover" type="Bool"><default>true</default></entry>
+    <entry name="fullCoverRadius" type="Int"><default>10</default></entry>
+    <entry name="fullTitlePos" type="Int"><default>1</default></entry>
+    <entry name="fullArtistPos" type="Int"><default>2</default></entry>
+    <entry name="fullAlbumPos" type="Int"><default>2</default></entry>
+    <entry name="fullHideAlbumSingles" type="Bool"><default>true</default></entry>
+    <entry name="fullScrollSpeed" type="Int"><default>3</default></entry>
+    <entry name="fullBackground" type="Int"><default>1</default></entry>
+    <entry name="fullCoverBackground" type="Bool"><default>false</default></entry>
+    <entry name="fullHideCoverTooltip" type="Bool"><default>false</default></entry>
+  </group>
+</kcfg>
